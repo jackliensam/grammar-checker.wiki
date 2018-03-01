@@ -1,0 +1,2 @@
+Welcome to the grammar-checker wiki!
+[Grammar check](https://grammarchecker.net) is designed to identify many grammatical and stylistic issues that a simple spell checker cannot detect. Grammar Checker is an absolutely free online grammar check tool. It detects contextual mistakes for English, German, Polish, Russian, and more than 20 other languages via spell check and Grammar check.
